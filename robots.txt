@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nidoneru.github.io/radiko-epg/sitemap.xml
+Sitemap: https://nidoneru.github.io/jma-weather-feed/sitemap.xml
